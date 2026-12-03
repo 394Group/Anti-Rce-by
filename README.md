@@ -38,7 +38,7 @@ by ShayTan | discord.gg/PdfdhD6rch
 
 
 طيب خلينا نوضح لكم بلعربي شوي مثل ماتشوفون في الصوره الاداه تقول ان في كود باور شيل تنفذ عندي طيب لو كان هاذه الباور شيل مشفر الاداه راح تفكه وتحلله واذا كان خطير راح تمنعه شي اكيد هاذي مهمه الاداه و الشخص الي يحاول ينفذ عليك باور شيل ماراح يقدر او حتي اذا حاول يتصل بجهازك ماراح يقدر لان حمايه ال|ASR موجوده داخل الاداه
-(https://cdn.discordapp.com/attachments/1528814751872847947/1578153367606141019/image.png?ex=6b13295b&is=6b11d7db&hm=19c942845043db68a15cf4effe9eb70469a1b926dd3243fe6415624800875081&animated=true)
+![صورة السجل](https://cdn.discordapp.com/attachments/1528814751872847947/1578153367606141019/image.png?ex=6b13295b&is=6b11d7db&hm=19c942845043db68a15cf4effe9eb70469a1b926dd3243fe6415624800875081&animated=true)
 
 <img src="[https://cdn.discordapp.com/attachments/1557474397588033568/1577711178572898425/al.jpg?ex=6b118d89&is=6b103c09&hm=fc16cb728edb15d5361899a0a692e31ba42f9d6fe37a10568500bd49a72a9a2a&animated=true]
   (https://cdn.discordapp.com/attachments/1528814751872847947/1578153367606141019/image.png?ex=6b13295b&is=6b11d7db&hm=19c942845043db68a15cf4effe9eb70469a1b926dd3243fe6415624800875081&animated=true)" alt=""> 
